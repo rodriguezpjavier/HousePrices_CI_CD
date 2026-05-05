@@ -1,0 +1,10 @@
+artifact_location: file:C:/Users/javie/OneDrive/HousePrices_CI_CD/mlruns/538970551304775022/models/m-193a7b6bea864e25ba5a3b21655df76d/artifacts
+creation_timestamp: 1777951975028
+experiment_id: '538970551304775022'
+last_updated_timestamp: 1777951992940
+model_id: m-193a7b6bea864e25ba5a3b21655df76d
+model_type: null
+name: model_housing
+source_run_id: 2e02ea2e5be34bbc890d1c8ebcccd49a
+status: 2
+status_message: null

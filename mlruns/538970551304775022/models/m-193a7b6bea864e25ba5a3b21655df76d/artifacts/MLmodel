@@ -1,0 +1,23 @@
+artifact_path: file:C:/Users/javie/OneDrive/HousePrices_CI_CD/mlruns/538970551304775022/models/m-193a7b6bea864e25ba5a3b21655df76d/artifacts
+flavors:
+  python_function:
+    env:
+      conda: conda.yaml
+      virtualenv: python_env.yaml
+    loader_module: mlflow.sklearn
+    model_path: model.pkl
+    predict_fn: predict
+    python_version: 3.12.7
+  sklearn:
+    code: null
+    pickled_model: model.pkl
+    serialization_format: cloudpickle
+    sklearn_version: 1.8.0
+    skops_trusted_types: null
+mlflow_version: 3.11.1
+model_id: m-193a7b6bea864e25ba5a3b21655df76d
+model_size_bytes: 752
+model_uuid: m-193a7b6bea864e25ba5a3b21655df76d
+prompts: null
+run_id: 2e02ea2e5be34bbc890d1c8ebcccd49a
+utc_time_created: '2026-05-05 03:32:55.276097'

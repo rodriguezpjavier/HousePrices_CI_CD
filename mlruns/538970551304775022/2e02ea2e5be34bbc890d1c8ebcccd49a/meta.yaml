@@ -1,0 +1,14 @@
+artifact_uri: file:C:/Users/javie/OneDrive/HousePrices_CI_CD/mlruns/538970551304775022/2e02ea2e5be34bbc890d1c8ebcccd49a/artifacts
+end_time: 1777951992983
+entry_point_name: ''
+experiment_id: '538970551304775022'
+lifecycle_stage: active
+run_id: 2e02ea2e5be34bbc890d1c8ebcccd49a
+run_name: Linear_SGD_Refined
+source_name: ''
+source_type: 4
+source_version: ''
+start_time: 1777951974534
+status: 3
+tags: []
+user_id: javie

@@ -1,0 +1,8 @@
+artifact_location: file:C:/Users/javie/OneDrive/HousePrices_CI_CD/mlruns/538970551304775022
+creation_time: 1777951973611
+experiment_id: '538970551304775022'
+last_update_time: 1777951973611
+lifecycle_stage: active
+name: Housing_Price_Prediction
+trace_location: null
+workspace: default

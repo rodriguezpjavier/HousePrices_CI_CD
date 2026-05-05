@@ -1,0 +1,48 @@
+name: Machine Learning Pipeline House Pricing
+
+# El flujo se activa con cada 'push' a la rama principal
+on:
+  push:
+    branches: [ main, master ]
+  pull_request:
+    branches: [ main, master ]
+
+jobs:
+  build-and-train:
+    runs-on: ubuntu-latest
+
+    steps:
+      # 1. Descargar el código del repositorio
+      - name: Checkout code
+        uses: actions/checkout@v3
+
+      # 2. Configurar el entorno de Python
+      - name: Set up Python 3.9
+        uses: actions/setup-python@v4
+        with:
+          python-version: '3.9'
+
+      # 3. Instalar dependencias usando el Makefile[cite: 1]
+      - name: Install dependencies
+        run: |
+          python -m pip install --upgrade pip
+          make install
+
+      # 4. Validar datos y criterios de selección del modelo
+      # Este paso ejecuta src/validate.py para asegurar que el modelo cumple el R2 > 80%
+      - name: Validate Model and Data
+        run: make validate
+
+      # 5. Ejecutar el entrenamiento con MLflow[cite: 1, 2]
+      # Este paso genera la carpeta mlruns/ con las métricas y el modelo
+      - name: Train model with SGDRegressor
+        run: make train
+
+      # 6. Guardar los resultados (Artefactos)[cite: 1]
+      # Permite descargar el modelo entrenado y los logs de MLflow desde GitHub
+      - name: Archive MLflow results
+        uses: actions/upload-artifact@v3
+        with:
+          name: mlflow-experiment-results
+          path: mlruns/
+          retention-days: 5

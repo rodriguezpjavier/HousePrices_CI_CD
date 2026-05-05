@@ -1,0 +1,14 @@
+learning_rate: 0.001
+epochs: 5000
+random_state: 1075
+
+data:
+  train_path: "data/Descarga_train.csv"
+  test_size: 0.2
+  target_column: "SalePrice"
+  umbral_corr: 0.5  # El umbral que definiste en tu código
+  random_state: 1075
+
+mlflow:
+  experiment_name: "Housing_Price_Prediction"
+  run_name: "Linear_SGD_Refined"

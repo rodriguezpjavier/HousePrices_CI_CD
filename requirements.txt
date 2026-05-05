@@ -1,0 +1,9 @@
+# Procesamiento de datos y matemáticas
+pandas
+numpy
+# Machine Learning y Preprocesamiento
+scikit-learn
+# MLOps y Seguimiento de Experimentos
+mlflow
+# Manejo de archivos de configuración
+pyyaml
